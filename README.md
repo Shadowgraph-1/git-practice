@@ -1,1 +1,1 @@
-﻿# Git Practice
+# Git Practice (typo fix)
